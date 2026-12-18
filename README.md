@@ -1,157 +1,90 @@
 # Hi, I'm Shafiq Rahman 👋
 
-**Founder & Principal Consultant \| ARRAN - Enterprise Data Consulting**
+**Senior Data Analyst** · Data Quality & Controls, Validation & Reconciliation
+T-SQL · SQL Server · Power BI · Microsoft Fabric · Medallion Architecture · CMS Healthcare Experience
 
-Welcome to my GitHub\!
 
-## About Me & ARRAN
+For over a decade, I have worked with enterprise data across SQL Server database
+administration (**global manufacturing application database support**), data analysis, business
+intelligence, and reporting automation. I have supported business-critical
+environments, built regulatory and non-regulatory reporting, and worked with
+business and audit stakeholders to turn complex data into information people
+can rely on.
 
-I am the Founder and Principal Consultant of **ARRAN**, an independent, founder-led enterprise data consulting practice focused on helping organizations understand, assess, validate, and improve the reliability of their enterprise data.
+Today I apply that foundation to Microsoft Fabric and modern analytics
+engineering. My aim hasn't changed: understand the business problem, validate
+the data, and deliver results that can be trusted.
 
-ARRAN provides specialized consulting services in data quality, validation, reconciliation, data controls, migration assurance, data analysis, and analytics engineering.
+💼 [LinkedIn](https://www.linkedin.com/in/shafiqrahman1716/)
 
-Our work focuses on identifying and investigating data quality issues, validating business rules and transformations, reconciling differences across systems and data sources, and assessing data accuracy, completeness, and consistency.
+---
 
-Through structured analysis, systematic validation, and documented evidence, ARRAN helps organizations gain a clearer understanding of their data and identify areas that require attention.
+## 📌 Featured Projects
 
-**ARRAN's guiding principle:**
+### 1. E-Commerce Shipping: End-to-End Microsoft Fabric Solution
+**[View the project →](https://github.com/shafiq-rahman1716/fabric-ecommerce-shipping-analytics)**
 
+End-to-end analytics solution on a public Kaggle shipping dataset, built with
+Medallion Architecture (Bronze → Silver → Gold) and a single Gold fact table
+serving Direct Lake reporting.
+
+- Spark SQL ingestion; T-SQL transformation and business logic
+- Incremental loading with a stored procedure and MERGE (SCD Type 1)
+- Orchestration with Fabric Data Pipelines
+- Power BI semantic model (Direct Lake), DAX measures, and row-level security
+- Executive Fulfillment & Operations Dashboard
+- Documented business problem, data dictionary, design decisions, and lessons learned
+
+*(Public dataset; no employer or client data.)*
+
+### 2. Enterprise Data Migration Validation, Controls & Reconciliation
+**[View the project →](https://github.com/shafiq-rahman1716/enterprise-data-migration-validation-controls-reconciliation)**
+
+Post-migration data quality assurance for a customer billing platform migration.
+Independent validation of Customers, Accounts, and Transactions (over 116,000
+in-scope records) against the approved scope, business rules, and
+source-to-target mappings.
+
+- Source and target profiling; population, key-uniqueness, and referential integrity checks
+- Business-rule, transformation, and field-level validation in SQL
+- Record-count and financial control-total reconciliation, with variances traced to documented causes
+- Confirmed exception logs with supporting SQL evidence
+- Final validation summary with an acceptance assessment (Fail / Not Ready for Acceptance)
+
+*(Simulated engagement: fictional organizations and synthetic data.)*
+
+---
+
+## 💼 Skills
+
+| Area | Skills |
+|---|---|
+| Data Quality & Controls | Data profiling, validation, reconciliation, exception analysis, business-rule and transformation validation, controls verification |
+| Data Analytics | Data analysis, investigation, root cause analysis, trend analysis, KPI validation |
+| Data Engineering | ETL/ELT, data integration, transformation, dimensional modeling, migration validation, incremental processing |
+| SQL Development | T-SQL, Spark SQL, complex queries, stored procedures, views, performance tuning |
+| Microsoft Fabric | Medallion architecture, OneLake, Lakehouse, Warehouse, SQL analytics endpoint, Data Pipelines, Dataflow Gen2, Direct Lake |
+| Business Intelligence | Power BI, DAX, SSRS, semantic models, row-level security |
+| SQL Server Administration | Database administration, backup and recovery, disaster recovery, security, enterprise and global manufacturing application database support |
+| Automation & Business Analysis | Process and reporting automation, requirements analysis, audit support, technical documentation |
+
+---
+
+## 🧭 How I Work
+
+1. Understand the business problem and objectives.
+2. Examine the data, business rules, and specifications.
+3. Validate data, assumptions, and results, and separate confirmed findings from assumptions.
+4. Design reliable, maintainable solutions.
+5. Document methods, evidence, and implementation clearly.
+6. Deliver work others can review, trust, and act on.
+
+---
+
+## 🏷️ ARRAN
+
+I founded **ARRAN**, a small independent practice for data validation and
+reconciliation, specializing in data migration initiatives.
 *Arranged for Accuracy. Validated for Confidence.*
+[arranusa.com](https://arranusa.com)
 
-Website: [https\://arranusa.com](https://arranusa.com)
-
-## Professional Background
-
-For over a decade, I have worked with enterprise data across SQL Server Database Administration, Data Analysis, Business Intelligence, reporting automation, and enterprise data platforms.
-
-My professional experience includes supporting business-critical SQL Server environments, developing analytical and operational reporting solutions, investigating complex data issues, collaborating with business and audit stakeholders, and supporting data-driven processes in large enterprise environments.
-
-My work has included financial services, enterprise operations, and federally regulated healthcare-related programs.
-
-Today, I bring that experience into ARRAN, combining hands-on technical analysis with structured consulting practices, clear documentation, and evidence-based findings.
-
-## ARRAN Consulting Services
-
-ARRAN offers specialized enterprise data consulting services across the following areas:
-
-- Data Validation  
-- Data Reconciliation  
-- Data Quality & Cleanup  
-- KPI / Report Validation  
-- Data Profiling & Assessment  
-- Migration QA / Source-to-Target Validation  
-- Data Mapping & Transformation Validation  
-- Data Controls Monitoring  
-- Data Analysis & Investigation  
-- Analytics Engineering & Data Modeling
-
-ARRAN works with organizations directly and can also support established consulting firms as a specialized delivery partner.
-
-For detailed service descriptions, visit [https\://arranusa.com](https://arranusa.com).
-
-## ARRAN's Relevance in the AI Era
-
-As Artificial Intelligence (AI), agentic AI, and automation continue to evolve, the importance of accurate, reliable, and independently validated enterprise data remains essential.
-
-While these technologies can accelerate data processing, analysis, and validation activities, organizations still need to establish whether business rules have been applied correctly, data has been accurately transformed, differences between systems have been properly reconciled, and results can be trusted.
-
-ARRAN focuses on these fundamental responsibilities through independent data assessment, validation, reconciliation, controls verification, and evidence-based investigation.
-
-Our approach recognizes the value of AI and automation while emphasizing the continued importance of professional judgment, business understanding, and documented evidence in establishing confidence in enterprise data.
-
-## Core Technologies & Technical Expertise
-
-### SQL Server & Enterprise Data
-
-- Microsoft SQL Server and T-SQL  
-- SQL-based Data Analysis and Investigation  
-- Data Profiling, Quality Assessment, and Validation  
-- Source-to-Target Reconciliation  
-- Business Rules and Data Transformation Validation  
-- Data Modeling and Dimensional Modeling  
-- ETL / ELT and Data Integration Concepts  
-- Reporting Automation and Business Intelligence
-
-### Microsoft Fabric & Analytics Technologies
-
-- Microsoft Fabric  
-- OneLake, Lakehouse, and Data Warehouse  
-- Data Pipelines and Dataflow Gen2  
-- Spark SQL  
-- Semantic Models and Direct Lake  
-- Power BI and DAX  
-- Analytical Data Modeling and Reporting
-
-These technologies represent my broader technical background and reflect my ‘Learning Never Ends’ philosophy and commitment to continuous professional development. ARRAN's consulting engagements are guided by specific business requirements, available systems, and the agreed scope of work.
-
-## My Approach
-
-Technology is valuable when it helps organizations solve meaningful business problems and make better decisions.
-
-Whether performing independent data assessments, validating migrated data, investigating discrepancies, or developing analytical solutions, my approach remains simple, focused, and consistent:
-
-- Understand the business problem and objectives.  
-- Examine the available data, business rules, and supporting specifications.  
-- Apply structured analysis and appropriate validation techniques.  
-- Investigate discrepancies and distinguish confirmed findings from assumptions.  
-- Document methodologies, supporting evidence, and results clearly.  
-- Deliver findings that organizations can understand, review, and act upon.
-
-**Structured analysis. Documented evidence. Clear findings. Auditable results.**
-
-## Featured Projects
-
-### Enterprise Data Migration Validation, Controls & Reconciliation
-
-*Customer Billing Platform Migration - Post-Migration Data Quality Assurance*
-
-A simulated real-world enterprise consulting engagement focused on post-migration data profiling, quality assessment, validation, controls verification, and source-to-target reconciliation of customer, account, and financial transaction data.
-
-The engagement involved validating migration scope and business rules, verifying data mappings and transformations, assessing data completeness, accuracy, uniqueness, and referential integrity, reconciling control totals, investigating discrepancies, and documenting confirmed exceptions with reproducible SQL queries and supporting evidence.
-
-Although this project uses a simulated engagement scenario and synthetic data, the scope of work, methodologies, validation processes, and deliverables closely reflect the practices followed in real-world enterprise data migration engagements. The project demonstrates the type of consulting services ARRAN offers and is prepared to deliver to its clients.
-
-**The project demonstrates:**
-
-- Source and target data profiling and assessment  
-- Migration scope and business-rule validation  
-- Data completeness, uniqueness, and integrity checks  
-- Source-to-target data reconciliation  
-- Data mapping and transformation validation  
-- Data quality and control assessments  
-- SQL-based discrepancy investigation  
-- Confirmed exception logs and supporting evidence  
-- Structured validation workpapers and documented findings
-
-### Project Deliverables
-
-The engagement includes the following technical documentation and supporting deliverables for Customers, Accounts, and Transactions:
-
-1. Cross-Document Reference - Provides references and traceability across validation workpapers, confirmed exceptions, and supporting evidence.  
-2. Target Validation Workpaper - Documents validation objectives, business rules, SQL-based checks, reconciliation results, observations, and findings.  
-3. Confirmed Exception Log - Records verified discrepancies, applicable business rules, exception classifications, and supporting references.  
-4. Supporting Exception Evidence - Provides reproducible SQL queries, investigation details, and supporting results for confirmed exceptions.  
-5. SQL Validation & Reconciliation Scripts - Contains the technical queries used for data profiling, business-rule validation, control checks, source-to-target comparison, and discrepancy investigation.  
-6. Final Validation Summary - Consolidates validation results, reconciliation outcomes, material exceptions, unresolved items, and the overall migration acceptance assessment.
-
-**Project Disclosure:** This project uses fictional organizations, systems, and representative data. The technical analysis, SQL validation, reconciliation, investigation, and documentation were performed as part of a simulated real-world consulting engagement.
-
-Additional projects will be published as they are completed and documented.
-
-## Contact & Professional Links
-
-**ARRAN - Enterprise Data Consulting**
-
-Website: [https\://arranusa.com](https://arranusa.com)
-
-LinkedIn: [https\://www\.linkedin.com/in/shafiqrahman1716/](https://www.linkedin.com/in/shafiqrahman1716/)
-
-GitHub: [https\://github.com/shafiq-rahman1716](https://github.com/shafiq-rahman1716)
-
-## Thank You
-
-Thank you for taking the time to explore my GitHub profile.
-
-I hope the projects, technical work, and documentation shared here provide a useful understanding of my professional experience, analytical approach, and the consulting capabilities behind ARRAN.
-
-I welcome opportunities to connect with organizations, consulting partners, and fellow data professionals who value accuracy, transparency, and reliable enterprise data.
